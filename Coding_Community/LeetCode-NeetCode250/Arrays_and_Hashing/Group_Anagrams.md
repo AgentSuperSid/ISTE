@@ -30,6 +30,9 @@ public:
     }
 };
 ```
+- Later while looking for more optimal solutions I saw that people used `&a`(as reference) instead of `a` in `for(auto a : m)`.
+- Later I learnt that by writing only `a` entire string is copied from `mp` to `a` which isnt needed in this question. So `&a` is a better option.
+
 ### What I Learned
 - In depth usage of vectors and how they can be applied along with hashmaps.
 - Usage of `auto` as datatype.
