@@ -4,7 +4,7 @@ Given an integer array nums, return true if any value appears at least twice in 
 
 ### Your Solution:
 
-```
+``` C++
 class Solution {
 public:
     bool containsDuplicate(vector<int>& nums) 
