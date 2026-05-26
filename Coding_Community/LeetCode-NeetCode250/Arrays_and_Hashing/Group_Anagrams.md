@@ -6,7 +6,7 @@ Given an array of strings strs, group the anagrams together. You can return the 
 - Initially I had some idea that in this we are supposed to arrage each string and then group them if the ordered string is same but I wasnt getting how to implement it.
 - Later I learnt more about vectors, how it works, the built in functions and how it can be applied in hashmaps.
 - Then I tried solving it with that knowledge.
-```
+``` C++
 class Solution {
 public:
     vector<vector<string>> groupAnagrams(vector<string>& strs) 
