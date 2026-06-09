@@ -1,2 +1,16 @@
 - Here I have made writups to most of the leetcode questions I have solved.
 - Questions are chosed from NeetCode250
+
+Template to write a writeup
+*link*
+*What they are asking to do*
+
+### Solution
+
+```C++
+
+```
+- 
+
+### What I Learned
+- 
