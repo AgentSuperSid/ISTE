@@ -34,7 +34,6 @@ public:
     }
 };
 ```
-- 
-
-### What I Learned
-- 
+- First I tried accessing each element from beginning to end. But later I realized it was better to start accessing from last.
+- I used `end` to skip the last positions where `0`'s were occupied.
+- After solving, I looked at the more efficient solution which was to focus on non `0` number swapping rather than `0` swapping.
