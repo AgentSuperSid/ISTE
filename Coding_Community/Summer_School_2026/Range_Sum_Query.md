@@ -63,3 +63,4 @@ public:
 ### What I Learned
 - Prefix Sum:
 - Creating a new array where each element is the sum of the elements before it and itself from the array list.
+- This can be used for more efficient calculations later on.
