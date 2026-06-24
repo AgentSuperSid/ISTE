@@ -5,11 +5,15 @@ You must solve this problem without using the library's sort function.
 
 ### Solution
 
+- I couldnt figure out myself so I looked up for solution online
+- Then I realized that I was simply complicating things by just focusing on actual sorting.
+- I didnt even see the details properly. The collection consisted only of 0s, 1s and 2s.
+- I could have just counted the frequencies and then append them in order to `nums` and return it.
+- Then based on this understanding I tried the problem again.
+
 ```C++
 
 ```
-- I couldnt figure out myself so I looked up for solution online
-- T
 
 ### What I Learned
-- 
+- See the given information properly and undertand what they are actually asking.
