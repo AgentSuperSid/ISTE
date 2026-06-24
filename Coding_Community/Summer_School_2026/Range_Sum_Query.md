@@ -40,32 +40,24 @@ public:
 ```
 class NumArray {
 public:
-    vector<int> col;
     vector<int> ttl;
     NumArray(vector<int>& nums) 
     {
-        ttl.resize(col.size() + 1); // +1 for the extra 0 in the beginning
+        ttl.resize(nums.size() + 1); // +1 for the extra 0 in the beginning
         ttl[0]=0;
-        col=nums;
-        for(int i=1;i<=col.size();i++)
+        for(int i=1;i<=nums.size();i++)
         {
-            ttl[i]=col[i-1]+ttl[i-1];
+            ttl[i]=nums[i-1]+ttl[i-1];
         }
     }
     
     int sumRange(int left, int right) 
     {
         int sum=0;
-        sum=ttl[right]-ttl[left];
+        sum=ttl[right+1]-ttl[left];
         return sum;
     }
 };
-
-/**
- * Your NumArray object will be instantiated and called as such:
- * NumArray* obj = new NumArray(nums);
- * int param_1 = obj->sumRange(left,right);
- */
 ```
 
 ### What I Learned
