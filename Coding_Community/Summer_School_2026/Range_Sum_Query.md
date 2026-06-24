@@ -32,6 +32,11 @@ public:
 };
 ```
 - I noticed that this solution had a very bad time complexity compared to others.
+- Then I learnt something about Prefix Sum concept.
+- By using this during for loop we can just subtract the unwanted part instead of adding all off them.
+- The initial adding part is done in the constructor (`NumArray()`)itself because it is only called once.
+- In `sumRange()` just subtract the unwanted elements from that sum.
 
 ### What I Learned
-- 
+- Prefix Sum:
+- Creating a new array where each element is the sum of the elements before it and itself from the array list.
