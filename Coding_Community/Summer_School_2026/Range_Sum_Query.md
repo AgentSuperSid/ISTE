@@ -36,6 +36,37 @@ public:
 - By using this during for loop we can just subtract the unwanted part instead of adding all off them.
 - The initial adding part is done in the constructor (`NumArray()`)itself because it is only called once.
 - In `sumRange()` just subtract the unwanted elements from that sum.
+- This is the appropriate solution:
+```
+class NumArray {
+public:
+    vector<int> col;
+    vector<int> ttl;
+    NumArray(vector<int>& nums) 
+    {
+        ttl.resize(col.size() + 1); // +1 for the extra 0 in the beginning
+        ttl[0]=0;
+        col=nums;
+        for(int i=1;i<=col.size();i++)
+        {
+            ttl[i]=col[i-1]+ttl[i-1];
+        }
+    }
+    
+    int sumRange(int left, int right) 
+    {
+        int sum=0;
+        sum=ttl[right]-ttl[left];
+        return sum;
+    }
+};
+
+/**
+ * Your NumArray object will be instantiated and called as such:
+ * NumArray* obj = new NumArray(nums);
+ * int param_1 = obj->sumRange(left,right);
+ */
+```
 
 ### What I Learned
 - Prefix Sum:
