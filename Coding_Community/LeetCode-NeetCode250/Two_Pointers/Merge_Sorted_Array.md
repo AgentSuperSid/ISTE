@@ -1,0 +1,19 @@
+https://leetcode.com/problems/merge-sorted-array/
+
+You are given two integer arrays nums1 and nums2, sorted in non-decreasing order, and two integers m and n, representing the number of elements in nums1 and nums2 respectively.
+Merge nums1 and nums2 into a single array sorted in non-decreasing order.
+The final sorted array should not be returned by the function, but instead be stored inside the array nums1. 
+To accommodate this, nums1 has a length of m + n, where the first m elements denote the elements that should be merged, and the last n elements are set to 0 and should be ignored. 
+nums2 has a length of n.
+
+### Solution
+
+```C++
+
+```
+- The first solution I tried, I started adding the numbers in ascending order to a temp variable and then intialied that valuse to `nums1`.
+- But By doing that a lot of `if-else` cases would pop up like in case `nums2` was empty, and having to do two more while loops in case either of the vecotrs to fill up later.
+- Also instead of using `m` and `n` I was using `nums1.size()` in many places which was also complicating things.
+
+### What I Learned
+- 
