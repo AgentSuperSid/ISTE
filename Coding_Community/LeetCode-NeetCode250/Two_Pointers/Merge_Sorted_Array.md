@@ -9,11 +9,38 @@ nums2 has a length of n.
 ### Solution
 
 ```C++
-
+class Solution {
+public:
+    void merge(vector<int>& nums1, int m, vector<int>& nums2, int n) 
+    {
+        int i=m+n-1;
+        int j=m-1;
+        int k=n-1;
+        {
+            while(j>=0 && k >=0)
+            {
+                if(nums1[j]>=nums2[k])
+                {
+                    nums1[i]=nums1[j--];
+                }
+                else
+                {
+                    nums1[i]=nums2[k--];
+                }
+                i--;
+            }
+            while(k>=0)
+            {
+                nums1[i]=nums2[k--];
+                i--;
+            }
+        }
+    }
+};
 ```
 - The first solution I tried, I started adding the numbers in ascending order to a temp variable and then intialied that valuse to `nums1`.
 - But By doing that a lot of `if-else` cases would pop up like in case `nums2` was empty, and having to do two more while loops in case either of the vecotrs to fill up later.
 - Also instead of using `m` and `n` I was using `nums1.size()` in many places which was also complicating things.
-
-### What I Learned
-- 
+- So I tried starting from last.
+- In case `nums1` all elements are covered then the other `while` loop will add the `nums2` values.
+- If `nums2` all elements are covered then anyways by default `nums1` has its elements so its fine.
