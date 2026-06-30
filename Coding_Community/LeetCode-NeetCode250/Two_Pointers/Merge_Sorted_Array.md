@@ -38,7 +38,7 @@ public:
     }
 };
 ```
-- The first solution I tried, I started adding the numbers in ascending order to a temp variable and then intialied that valuse to `nums1`.
+- The first solution I tried, I started adding the numbers in ascending order to a temp variable and then initialized that value to `nums1`.
 - But By doing that a lot of `if-else` cases would pop up like in case `nums2` was empty, and having to do two more while loops in case either of the vecotrs to fill up later.
 - Also instead of using `m` and `n` I was using `nums1.size()` in many places which was also complicating things.
 - So I tried starting from last.
