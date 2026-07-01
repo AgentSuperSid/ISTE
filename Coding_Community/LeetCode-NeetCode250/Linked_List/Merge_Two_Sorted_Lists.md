@@ -83,7 +83,10 @@ public:
     }
 };
 ```
-
+#### Time Complexity
+`O(m + n)`
+#### Space Complexity
+`O(1)`
 ### Explanation
 - The first `if-else` statements were the gaurd clasuses to return directly in case there are empty lists
 ```
@@ -119,7 +122,7 @@ while(curr1!=nullptr && curr2!=nullptr)
                     curr2->next=curr1;
                     prev1=curr2;
                     curr2=temp2;
-                    if(temp2!=nullptr
+                    if(temp2!=nullptr)
                     {
                         temp2=temp2->next;
                     }
