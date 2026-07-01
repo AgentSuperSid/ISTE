@@ -84,7 +84,7 @@ public:
 };
 ```
 #### Time Complexity
-`O(m + n)`
+`O(m + n)` (where `m` and `n` are sizes of `list1` and `list2` respectively).
 #### Space Complexity
 `O(1)`
 ### Explanation
