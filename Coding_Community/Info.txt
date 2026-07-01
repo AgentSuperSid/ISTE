@@ -20,5 +20,5 @@ Template to write a writeup:
 ### What I Learned
 - 
 
-Refer to ISTE/Coding_Community/LeetCode-NeetCode250/Linked_List/Merge_Two_Sorted_Lists.md for a proper writeup example.
+Refer to 'ISTE/Coding_Community/LeetCode-NeetCode250/Linked_List/Merge_Two_Sorted_Lists.md' for a proper writeup example.
 
