@@ -6,19 +6,24 @@ Template to write a writeup:
 *What they are asking to do*
 
 ### Solution
-
+- 
 ```C++
 
 ```
-- 
-### Explanation
+#### Time Complexity
+`O()`
+#### Space Complexity
+`O()`
+### Explanation (with testcase tracing)
 - 
 ```
 
 ```
+- At this point, the value of `the variable to be returned` is ` `.
+
 
 ### What I Learned
 - 
 
 Refer to 'ISTE/Coding_Community/LeetCode-NeetCode250/Linked_List/Merge_Two_Sorted_Lists.md' for a proper writeup example.
-
+(No walkthrough with a concrete example (e.g. list1 = [1,2,4], list2 = [1,3,4]) — dense code explained in prose is much harder to follow than code explained with a visual trace.)
