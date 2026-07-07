@@ -90,7 +90,7 @@ public:
         tmp1=tmp1->next;
         tmp2=tmp2->next;
 ```
-- Now `carry=0`,`sum=7`, `res=[7]`.
+- Now 1. `carry=0`,`sum=7`, `res=[7]`.
 - Then inside the loop, similiar logic is applied till either or both `tmp1` and `tmp2` come out of their lists.
 ```
  while(tmp1!=nullptr && tmp2!=nullptr)
@@ -105,8 +105,8 @@ public:
         }
 ```
 - For each iteration
-`carry=1`,`sum=0`, `res=[7,0]`
-`carry=0`,`sum=8`, `res=[7,0,8]`
+2. `carry=1`,`sum=0`, `res=[7,0]`
+3. `carry=0`,`sum=7(+1 carry so 8)`, `res=[7,0,8]`
 - The below if statements are used in case the number of digits in `l1` and `l2` are not same. For our example its not needed.
 ```
 if(tmp1==nullptr)
