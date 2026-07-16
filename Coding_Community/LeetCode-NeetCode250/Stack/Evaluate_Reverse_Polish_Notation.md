@@ -33,39 +33,33 @@ public:
         int a = 0;
         int b = 0;
 
-        while (pos < tokens.size()) {
+        while (pos < tokens.size())
+        {
             if (tokens[pos] != "+" && tokens[pos] != "-" &&
                 tokens[pos] != "*" && tokens[pos] != "/")
             {
-                /*
-                if(top!=-1)
-               {
-                   a=restack[top]; // To keep the previous number ready.
-               }
-               */
-
-                restack[++top] =
-                    stoi(tokens[pos]);
-
-            } else {
-                b = restack[top--];
-                a = restack[top--];
-                switch (tokens[pos][0])
-                {
-                case '+':
-                    temp = a + b;
-                    break;
-                case '-':
-                    temp = a - b;
-                    break;
-                case '*':
-                    temp = a * b;
-                    break;
-                case '/':
-                    temp = a / b;
-                }
-                restack[++top] = temp;
+                restack[++top] = stoi(tokens[pos]);
             }
+            else
+                {
+                    b = restack[top--];
+                    a = restack[top--];
+                    switch (tokens[pos][0])
+                    {
+                        case '+':
+                            temp = a + b;
+                            break;
+                        case '-':
+                            temp = a - b;
+                            break;
+                        case '*':
+                            temp = a * b;
+                            break;
+                        case '/':
+                            temp = a / b;
+                    }
+                    restack[++top] = temp;
+                }    
             pos++;
         }
 
@@ -82,9 +76,47 @@ eg: tokens = ["2","1","+","3","*"]
 - `pos` was used to traverse `tokens` using a while loop.
 - The below code is used to check if the string was a number. If yes then it would be pushed to our stack `restack`.
 ```
-
+ if (tokens[pos] != "+" && tokens[pos] != "-" &&
+                tokens[pos] != "*" && tokens[pos] != "/")
+            {
+                restack[++top] = stoi(tokens[pos]);
+            }
 ```
-- At this point, the value of `the variable to be returned` is ` `.
+- So after 2 loops `restack`=[2,1]
+- Then `+` comes, so the else block runs.
+```
+ else
+                {
+                    b = restack[top--];
+                    a = restack[top--];
+                    switch (tokens[pos][0])
+                    {
+                        case '+':
+                            temp = a + b;
+                            break;
+                        case '-':
+                            temp = a - b;
+                            break;
+                        case '*':
+                            temp = a * b;
+                            break;
+                        case '/':
+                            temp = a / b;
+                    }
+                    restack[++top] = temp;
+                }
+```
+- The top two elements in `restack` is popped and stored in `a` and `b`.
+- Then using switch case the respective operation is performed and the result is pushed back to `restack`.
+- `pos++` is to go to the next element in `tokens`.
+- Now `restack`=[3]
+- Then next is a number (`3`) so its pushed into `restack`.
+- `restack`=[3,3]
+- Next comes `*` so `3` and `3` are popped and their product (`9`) is pushed back to `restack`.
+- `restack`=[9]
+- Now `pos` value in the next iteration is greater than `tokens.size()` so the program comes out of the while loop.
+- The remaining value in `restack` (`[9]`) is the result so it is returned.
+- So the output is `9`.
 
 
 ### What I Learned
