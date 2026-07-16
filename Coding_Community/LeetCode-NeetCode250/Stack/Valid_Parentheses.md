@@ -25,7 +25,8 @@ public:
             }
             else
             {
-                if(top!=-1) //This condition because there is a chance that `s` starts with `')'`,`'}'`,`']'`. This wouldnt make top increment and isnt valid in the first place.
+                if(top!=-1)
+//This condition because there is a chance that `s` starts with `')'`,`'}'`,`']'`. This wouldnt make top increment and isnt valid in the first place.
                 {
                     if(s[i]=='}'&&stk[top]=='{' || s[i]==']'&&stk[top]=='[' || s[i]==')'&&stk[top]=='(')
                     {
@@ -55,11 +56,41 @@ public:
 `O(n)` where `n` is size of `s`.
 #### Space Complexity
 `O(n)`
-### Explanation (with testcase tracing)
-- 
-```
+### Explanation
 
+- eg: s = "([)]"
+- We traverse each character in the string `s` using a for loop.
+- Below if block checks for opening brackets in `s[i]` and pushes it to `stk`.
 ```
+ if(s[i]=='('||s[i]=='['||s[i]=='{')
+            {
+                stk[++top]=s[i];
+            }
+```
+- If `s[i]` is a closing bracket then the else block runs.
+```
+   else
+            {
+                if(top!=-1)
+//This condition because there is a chance that `s` starts with `')'`,`'}'`,`']'`. This wouldnt make top increment and isnt valid in the first place.
+                {
+                    if(s[i]=='}'&&stk[top]=='{' || s[i]==']'&&stk[top]=='[' || s[i]==')'&&stk[top]=='(')
+                    {
+                        top--;
+                        continue;
+                    }
+                    else //Meaning somewhere in `s` its like (} or [) etc.
+                    {
+                        return false;
+                    }
+                }
+                else //top is -1, explanation is there up.
+                {
+                    return false;
+                }
+            }
+```
+- 
 - At this point, the value of `the variable to be returned` is ` `.
 
 
