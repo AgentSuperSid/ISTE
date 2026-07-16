@@ -13,25 +13,30 @@ The input represents a valid arithmetic expression in a reverse polish notation.
 The answer and all the intermediate calculations can be represented in a 32-bit integer.
 
 ### Solution
-- It was my first stacks question so for some basics I was referring to GfGs
+- It was my first stacks question so for some basics I was referring to GfGs.
+- I first thought of using `t1` instead of `a` and directly access the elements as `restack[top--]` instead of `b`.
+- But it would make things a bit complicated to understand and fix.
+- Also I was getting error at first for `restack[++top] = stoi(tokens[pos]);`.
+- I later understood that it was due to some other issue in while loop condition where I had written `pos <= tokens.size()`.
+- It would try to access positions outside `tokens`, that was garbage values which `stoi()` functions was not understanding.
+
 ```C++
 class Solution {
 public:
     int
-    evalRPN(vector<string>& tokens) // First stack Q so referred gfg for basics
+    evalRPN(vector<string>& tokens)
     {
         int top = -1;
-        vector<int> restack(tokens.size()); // Not [tokens.size]
-        int pos = 0;                        // Traversing `tokens`
+        vector<int> restack(tokens.size());
+        int pos = 0;
         int temp = 0;
         int a = 0;
         int b = 0;
 
-        // I am assuming here overflow may not be n option. In case In redusing
-        // stacksize then ill see.
         while (pos < tokens.size()) {
             if (tokens[pos] != "+" && tokens[pos] != "-" &&
-                tokens[pos] != "*" && tokens[pos] != "/") {
+                tokens[pos] != "*" && tokens[pos] != "/")
+            {
                 /*
                 if(top!=-1)
                {
@@ -40,14 +45,13 @@ public:
                */
 
                 restack[++top] =
-                    stoi(tokens[pos]); // =tokens[pos]-"0";
-                                       // //atoi(tokens[pos].c_str())
-                // b=restack[top];
+                    stoi(tokens[pos]);
 
             } else {
                 b = restack[top--];
                 a = restack[top--];
-                switch (tokens[pos][0]) {
+                switch (tokens[pos][0])
+                {
                 case '+':
                     temp = a + b;
                     break;
@@ -61,7 +65,6 @@ public:
                     temp = a / b;
                 }
                 restack[++top] = temp;
-                // t1=temp; //
             }
             pos++;
         }
@@ -71,11 +74,13 @@ public:
 };
 ```
 #### Time Complexity
-`O()`
+`O(n)` Where `n` is size of `tokens`.
 #### Space Complexity
-`O()`
-### Explanation (with testcase tracing)
-- 
+`O(n)`
+### Explanation
+eg: tokens = ["2","1","+","3","*"]
+- `pos` was used to traverse `tokens` using a while loop.
+- The below code is used to check if the string was a number. If yes then it would be pushed to our stack `restack`.
 ```
 
 ```
@@ -83,4 +88,5 @@ public:
 
 
 ### What I Learned
-- 
+- `atoi(ch)` - To convert character to integer.
+- `stoi(str)` - To conver string to integer.
