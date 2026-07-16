@@ -1,5 +1,5 @@
 - Here I have made writups to most of the leetcode questions I have solved.
-- Questions are chosed from NeetCode250
+- Questions are chosen from NeetCode250
 
 Template to write a writeup:
 *link*
