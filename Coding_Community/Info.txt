@@ -2,7 +2,7 @@
 - Questions are chosen from NeetCode250
 
 Template to write a writeup:
-*link*
+[Name](link)
 *What they are asking to do*
 
 ### Solution
