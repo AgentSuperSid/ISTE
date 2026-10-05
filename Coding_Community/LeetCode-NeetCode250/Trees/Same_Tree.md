@@ -39,6 +39,13 @@ public:
     }
 };
 ```
+- Then after looking for other solutions I found out this part of my code
+```
+ else if(p==NULL && q!=NULL || p!=NULL && q==NULL)
+```
+the condition part could be replaced with just `p==NULL || q==NULL`.
+- Also on further tracing I realised that the final `return true;` code I had written just in case, was not needed as it is not reachable at any case.
+
 #### Time Complexity
 `O(n)`
 #### Space Complexity
