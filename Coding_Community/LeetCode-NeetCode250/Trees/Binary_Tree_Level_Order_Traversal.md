@@ -25,7 +25,7 @@ public:
 
         level++;
 
-        if(level > ans.size() - 1)
+        if(level > ans.size() - 1 && (root->left!=NULL || root->right!=NULL))
             ans.push_back({});
 
         if(root->left != NULL)
