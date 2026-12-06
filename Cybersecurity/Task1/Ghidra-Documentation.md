@@ -20,3 +20,12 @@ Ghidra helps analysts understand how a program works when its original source co
 ### Who typically uses it?
 
 Malware analysts, security researchers, reverse engineers, and students can use Ghidra to understand how compiled software works, investigate suspicious programs, and study possible security vulnerabilities.
+
+## Repo Structure
+
+## Technologies Used
+- Java(Primary) - Used for building the software
+- C++ - Used for building the software
+- HTML - Just for documentations, links for training materials
+- Shell - Used for writing automation scripts for operating system tasks.
+- Python - For scripting and automation in a larger scale.
