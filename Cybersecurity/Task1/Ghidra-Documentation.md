@@ -24,8 +24,9 @@ Malware analysts, security researchers, reverse engineers, and students can use 
 ## Repo Structure
 
 ## Technologies Used
-- Java(Primary) - Used for building the software
-- C++ - Used for building the software
+- Java(Primary) - Used for building much of the software
+- C++ - Used in native components(code complied directly for our CPU/OS) including the decompiler.
 - HTML - Just for documentations, links for training materials
-- Shell - Used for writing automation scripts for operating system tasks.
-- Python - For scripting and automation in a larger scale.
+- Shell - Used for writing automation scripts for operating system tasks like launching Ghidra on Linux or MacOS.
+- Python - For scripting and automation of analysis tasks.PyGhidra(Python library for Ghidra) also allows Python code to access Ghidra's features.
+- Gradle - A build tool to automate tasks like preparing dependancies from it source code to your system.
