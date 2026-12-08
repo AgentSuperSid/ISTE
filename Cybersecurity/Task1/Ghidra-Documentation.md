@@ -24,10 +24,23 @@ Malware analysts, security researchers, reverse engineers, and students can use 
 ## Repo Structure
 
 ## Technologies Used
-- Java(Primary) - Used for building much of the software
-- C++ - Used in native components(code complied directly for our CPU/OS) including the decompiler.
-- HTML - Just for documentations, links for training materials
-- Shell - Used for writing automation scripts for operating system tasks like launching Ghidra on Linux or MacOS.
-- Python - For scripting and automation of analysis tasks.PyGhidra(Python library for Ghidra) also allows Python code to access Ghidra's features.
-- Gradle - A build tool to automate tasks like preparing dependancies from it source code to your system.
-- Sleigh - Used to describe processor instructions and their behavior, which helps Ghidra  analyze programs for different processor architectures.
+
+- **Java (primary):** Used to build much of the Ghidra application.
+- **C++:** Used in native components, including the decompiler.
+  Native code is compiled for a target operating system and processor.
+- **HTML:** Used for documentation, help pages and training materials.
+- **Shell:** Used for scripts that automate operating system tasks,
+  such as launching Ghidra on Linux or macOS.
+- **Python:** Used for scripting and automating analysis tasks.
+  PyGhidra, a Python library for Ghidra, also allows Python code to
+  access Ghidra's features.
+- **Gradle:** A build tool used to automate tasks such as preparing
+  dependencies and building Ghidra from its source code.
+- **Sleigh:** A language used to describe processor instructions and
+  their behavior, helping Ghidra analyze programs for different
+  processor architectures.
+
+Ghidra is primarily a desktop application. Its GitHub repository
+can be viewed in a browser.
+**Source:** [Ghidra Developer's Guide](https://github.com/NationalSecurityAgency/ghidra/blob/master/DevGuide.md)
+
