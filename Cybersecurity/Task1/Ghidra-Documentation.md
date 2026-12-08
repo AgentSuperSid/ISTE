@@ -30,3 +30,4 @@ Malware analysts, security researchers, reverse engineers, and students can use 
 - Shell - Used for writing automation scripts for operating system tasks like launching Ghidra on Linux or MacOS.
 - Python - For scripting and automation of analysis tasks.PyGhidra(Python library for Ghidra) also allows Python code to access Ghidra's features.
 - Gradle - A build tool to automate tasks like preparing dependancies from it source code to your system.
+- Sleigh - Used to describe processor instructions and their behavior, which helps Ghidra  analyze programs for different processor architectures.
