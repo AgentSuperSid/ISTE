@@ -29,8 +29,7 @@ Malware analysts, security researchers, reverse engineers, and students can use 
 - **C++:** Used in native components, including the decompiler.
   Native code is compiled for a target operating system and processor.
 - **HTML:** Used for documentation, help pages and training materials.
-(Ghidra is primarily a desktop application. Its GitHub repository
-can be viewed in a browser.)
+(Ghidra is primarily a desktop application.)
 - **Shell:** Used for scripts that automate operating system tasks,
   such as launching Ghidra on Linux or macOS.
 - **Python:** Used for scripting and automating analysis tasks.
